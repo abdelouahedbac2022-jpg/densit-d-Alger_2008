@@ -84,7 +84,7 @@ function highlight(e) {
 function reset(e) { geojson.resetStyle(e.target); info.update(); }
 function zoomTo(e) { map.fitBounds(e.target.getBounds()); }
 
-fetch('data/algiers_communes.geojson')
+fetch('./algiers_communes.geojson')
   .then(r => r.json())
   .then(data => {
     data.features.forEach(f => {
